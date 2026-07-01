@@ -1,0 +1,10 @@
+[project]
+name = "qwen-0-5-unwrap"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=1.21.0",
+    "safetensors>=0.8.0",
+    "tokenizers>=0.23.1",
+    "torch>=2.12.1",
+]
