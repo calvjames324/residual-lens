@@ -1,0 +1,11 @@
+2026-07-01 20:33:50,749 INFO loading model from ./models/qwen2_5_1_5b_instruct
+2026-07-01 20:35:09,642 INFO running layer 20
+2026-07-01 20:35:12,451 INFO running layer 21
+2026-07-01 20:35:13,921 INFO running layer 22
+2026-07-01 20:35:15,792 INFO running layer 23
+2026-07-01 20:35:20,153 INFO running layer 24
+2026-07-01 20:35:24,520 INFO running layer 25
+2026-07-01 20:35:28,864 INFO running layer 26
+2026-07-01 20:35:33,255 INFO running layer 27
+2026-07-01 20:35:35,000 INFO running final output
+2026-07-01 20:35:36,767 INFO wrote results to results/logit_lens.json
